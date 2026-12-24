@@ -5,7 +5,7 @@ Je développe des applications pour le quotidien et le pilotage des commerces. J
 <table>
 <tr>
 <td width="50%" valign="top">
-<a href="https://github.com/WYN-Analytics/Public_projets#quotileo"><img src="captures/selection-quotileo.webp" width="100%" alt="Quotileo - Accueil, services et agenda sur Android"></a><br>
+<a href="https://play.google.com/store/apps/details?id=app.quotileo.mobile"><img src="captures/quotileo-google-play.png" width="100%" alt="Installer Quotileo sur Google Play - QR code et aperçu Android"></a><br>
 <strong><a href="https://github.com/WYN-Analytics/Public_projets#quotileo">Quotileo</a></strong><br>
 Organiser ses repas, ses courses et son budget.<br>
 <strong><a href="https://play.google.com/store/apps/details?id=app.quotileo.mobile&amp;hl=fr&amp;gl=FR">Installer sur Google Play</a></strong> · <a href="https://www.wyngroup.fr/logiciels/quotileo#installation">Web sur demande</a>
@@ -25,10 +25,10 @@ Gérer ses mots de passe sur Windows et Android.<br>
 <strong><a href="https://www.wyngroup.fr/contact">Demander un accès</a></strong> · <a href="https://www.wyngroup.fr/logiciels/wyn-vault#installation">Versions</a>
 </td>
 <td width="50%" valign="top">
-<a href="https://github.com/WYN-Analytics/Public_projets#toutipres"><img src="captures/selection-toutipres.webp" width="100%" alt="Toutipres - Catalogue web et stations à Lyon sur Android"></a><br>
+<a href="https://play.google.com/store/apps/details?id=fr.toutipres.app"><img src="captures/toutipres-google-play.png" width="100%" alt="Installer Toutipres sur Google Play - QR code et aperçu Android"></a><br>
 <strong><a href="https://github.com/WYN-Analytics/Public_projets#toutipres">Toutipres</a></strong><br>
 Trouver une station, un commerce ou une sortie.<br>
-<strong><a href="https://www.toutipres.fr/telechargements/Toutipres-1.1.81-Bleu-Nuit.apk">Télécharger l’APK</a></strong> · <a href="https://www.toutipres.fr/">Ouvrir le site</a>
+<strong><a href="https://play.google.com/store/apps/details?id=fr.toutipres.app">Installer sur Google Play</a></strong> · <a href="https://www.toutipres.fr/">Ouvrir le site</a>
 </td>
 </tr>
 </table>
