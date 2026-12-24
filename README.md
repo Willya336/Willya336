@@ -33,7 +33,7 @@ Trouver une station, un commerce ou une sortie.<br>
 </tr>
 </table>
 
-**[Les 23 projets](https://github.com/WYN-Analytics/Public_projets#mes-projets)** · [IA et automatisation](https://github.com/WYN-Analytics/Public_projets#ia-données-et-automatisation) · [Études de cas BI](https://github.com/WYN-Analytics/Public_projets#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
+**[Les 22 projets](https://github.com/WYN-Analytics/Public_projets#mes-projets)** · [IA et automatisation](https://github.com/WYN-Analytics/Public_projets#ia-données-et-automatisation) · [Études de cas BI](https://github.com/WYN-Analytics/Public_projets#quatre-études-de-cas) · [WYN Group](https://www.wyngroup.fr/) · [Contact](https://www.wyngroup.fr/contact)
 
 ## Mes autres projets
 
